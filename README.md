@@ -1,4 +1,4 @@
-# Osama Shabih: AI/ML Learning Notes & Code (CloudJune)
+# CloudJune AI Engineering — Learning Portfolio 
 
 **Team:** CloudJune / AI Team
 **Reporting Manager:** Anuj Dhiman
