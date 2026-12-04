@@ -4,7 +4,7 @@
 **Back to:** [Week 1 README](README.md)
 
 ## Day 1 — 30 November 2026: ML Foundations & Data Preparation
-* Topics: ML & DL Basics & [Data Preprocessing & Feature Engineering](https://github.com/Osama-Cloudjune/-Learning-Notes-Code-CloudJune-Learning-repo/tree/main/week-1/feature-engineering)
+* Topics: [ML & DL Basics](https://github.com/Osama-Cloudjune/-Learning-Notes-Code-CloudJune-Learning-repo/tree/main/week-1/ML%20%26%20DL%20Basics%20) & [Data Preprocessing & Feature Engineering](https://github.com/Osama-Cloudjune/-Learning-Notes-Code-CloudJune-Learning-repo/tree/main/week-1/feature-engineering)
 * Covered: ML/DL concepts, types and applications; preprocessing, feature engineering, transformation, scaling, encoding and Scikit-learn pipelines.
 
 ## Day 2 — 01 December 2026: Model Selection, Tuning & Ensembles
