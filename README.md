@@ -1,6 +1,6 @@
-# CloudJune AI Engineering — Learning Portfolio
+# Osama Shabih: AI/ML Learning Notes & Code (CloudJune)
 
-**Learner:** Osama Shabih
+**Team:** CloudJune / AI Team
 **Reporting Manager:** Anuj Dhiman
 
 ## Portfolio Structure
