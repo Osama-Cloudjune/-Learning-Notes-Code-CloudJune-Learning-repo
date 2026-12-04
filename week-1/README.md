@@ -14,7 +14,7 @@ Alongside the learning plan, I also worked on the **DOXIS – Document Verificat
 
 | # | Topic | Day | Folder | What was covered |
 |---|-------|-----|--------|------------------|
-| 01 | ML & DL Basics | Day 1 (30 Nov) | Concepts (see notes) | Core concepts, types and practical applications of ML and DL |
+| 01 | ML & DL Basics | Day 1 (30 Nov) | (https://github.com/Osama-Cloudjune/-Learning-Notes-Code-CloudJune-Learning-repo/tree/main/week-1/ML%20%26%20DL%20Basics%20) | Core concepts, types and practical applications of ML and DL |
 | 02 | Data Preprocessing & Feature Engineering | Day 1 (30 Nov) | [feature-engineering](https://github.com/Osama-Cloudjune/-Learning-Notes-Code-CloudJune-Learning-repo/tree/main/week-1/feature-engineering) | Preprocessing, feature engineering, transformation, scaling, encoding, Scikit-learn pipelines |
 | 03 | Model Selection | Day 2 (01 Dec) | [model selections](https://github.com/Osama-Cloudjune/-Learning-Notes-Code-CloudJune-Learning-repo/tree/main/week-1/model%20selections) | Model selection and performance evaluation |
 | 04 | Hyperparameter Tuning | Day 2 (01 Dec) | [Hyperparameter-tunning](https://github.com/Osama-Cloudjune/-Learning-Notes-Code-CloudJune-Learning-repo/tree/main/week-1/Hyperparameter-tunning) | Hyperparameter tuning techniques |
