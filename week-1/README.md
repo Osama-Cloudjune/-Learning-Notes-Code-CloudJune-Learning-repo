@@ -6,7 +6,7 @@
 
 ## 1. Week 1 Overview
 
-This folder covers the 7 core ML & DL topics learned in Week 1, with a focus on practical implementation along with theoretical understanding. Notes, code examples and revision material are kept updated here in GitHub.
+This folder covers the 9 core ML & DL topics learned in Week 1, with a focus on practical implementation along with theoretical understanding. Notes, code examples and revision material are kept updated here in GitHub.
 
 Alongside the learning plan, I also worked on the **DOXIS – Document Verification & Risk Intelligence** project (QR/barcode and stamp/signature detection, consistency checks and risk assessment).
 
@@ -14,7 +14,7 @@ Alongside the learning plan, I also worked on the **DOXIS – Document Verificat
 
 | # | Topic | Day | Folder | What was covered |
 |---|-------|-----|--------|------------------|
-| 01 | ML & DL Basics | Day 1 (30 Nov) | (https://github.com/Osama-Cloudjune/-Learning-Notes-Code-CloudJune-Learning-repo/tree/main/week-1/ML%20%26%20DL%20Basics%20) | Core concepts, types and practical applications of ML and DL |
+| 01 | ML & DL Basics | Day 1 (30 Nov) | [ML & DL Basics](https://github.com/Osama-Cloudjune/-Learning-Notes-Code-CloudJune-Learning-repo/tree/main/week-1/ML%20%26%20DL%20Basics%20) | Core concepts, types and practical applications of ML and DL |
 | 02 | Data Preprocessing & Feature Engineering | Day 1 (30 Nov) | [feature-engineering](https://github.com/Osama-Cloudjune/-Learning-Notes-Code-CloudJune-Learning-repo/tree/main/week-1/feature-engineering) | Preprocessing, feature engineering, transformation, scaling, encoding, Scikit-learn pipelines |
 | 03 | Model Selection | Day 2 (01 Dec) | [model selections](https://github.com/Osama-Cloudjune/-Learning-Notes-Code-CloudJune-Learning-repo/tree/main/week-1/model%20selections) | Model selection and performance evaluation |
 | 04 | Hyperparameter Tuning | Day 2 (01 Dec) | [Hyperparameter-tunning](https://github.com/Osama-Cloudjune/-Learning-Notes-Code-CloudJune-Learning-repo/tree/main/week-1/Hyperparameter-tunning) | Hyperparameter tuning techniques |
