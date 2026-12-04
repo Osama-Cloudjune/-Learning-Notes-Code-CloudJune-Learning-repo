@@ -14,23 +14,27 @@ Alongside the learning plan, I also worked on the **DOXIS – Document Verificat
 
 | # | Topic | Day | Folder | What was covered |
 |---|-------|-----|--------|------------------|
-| 01 | ML & DL Basics | Day 1 (30 Nov) | [01-ml-dl-basics](01-ml-dl-basics) | Core concepts, types and practical applications of ML and DL |
-| 02 | Data Preprocessing & Feature Engineering | Day 1 (30 Nov) | [02-data-preprocessing-feature-engineering](02-data-preprocessing-feature-engineering) | Preprocessing, feature engineering, transformation, scaling, encoding, Scikit-learn pipelines |
-| 03 | Model Selection & Hyperparameter Tuning | Day 2 (01 Dec) | [03-model-selection-hyperparameter-tuning](03-model-selection-hyperparameter-tuning) | Model selection, hyperparameter tuning, performance evaluation |
-| 04 | Ensemble Methods | Day 2 (01 Dec) | [04-ensemble-methods](04-ensemble-methods) | Random Forest, Boosting, Stacking, Blending |
-| 05 | Model Evaluation Metrics | Day 3 (02 Dec) | [05-model-evaluation-metrics](05-model-evaluation-metrics) | Key metrics for classification, regression and deep learning models |
-| 06 | Neural Network Training & Transfer Learning | Day 4 (03 Dec) | [06-neural-networks-transfer-learning](06-neural-networks-transfer-learning) | Neural networks, key concepts and optimization techniques |
-| 07 | PyTorch | Day 5 (04 Dec) | [07-pytorch](07-pytorch) | PyTorch fundamentals, neural networks using core modules |
+| 01 | ML & DL Basics | Day 1 (30 Nov) | Concepts (see notes) | Core concepts, types and practical applications of ML and DL |
+| 02 | Data Preprocessing & Feature Engineering | Day 1 (30 Nov) | [feature-engineering](https://github.com/Osama-Cloudjune/-Learning-Notes-Code-CloudJune-Learning-repo/tree/main/week-1/feature-engineering) | Preprocessing, feature engineering, transformation, scaling, encoding, Scikit-learn pipelines |
+| 03 | Model Selection | Day 2 (01 Dec) | [model selections](https://github.com/Osama-Cloudjune/-Learning-Notes-Code-CloudJune-Learning-repo/tree/main/week-1/model%20selections) | Model selection and performance evaluation |
+| 04 | Hyperparameter Tuning | Day 2 (01 Dec) | [Hyperparameter-tunning](https://github.com/Osama-Cloudjune/-Learning-Notes-Code-CloudJune-Learning-repo/tree/main/week-1/Hyperparameter-tunning) | Hyperparameter tuning techniques |
+| 05 | Ensemble Methods | Day 2 (01 Dec) | [Ensemble methods](https://github.com/Osama-Cloudjune/-Learning-Notes-Code-CloudJune-Learning-repo/tree/main/week-1/Ensemble%20methods) | Random Forest, Boosting, Stacking, Blending |
+| 06 | Model Evaluation Metrics | Day 3 (02 Dec) | [Model-Evaluation metrics](https://github.com/Osama-Cloudjune/-Learning-Notes-Code-CloudJune-Learning-repo/tree/main/week-1/Model-Evaluation%20metrics) | Key metrics for classification, regression and deep learning models |
+| 07 | Neural Networks | Day 4 (03 Dec) | [Neural Network](https://github.com/Osama-Cloudjune/-Learning-Notes-Code-CloudJune-Learning-repo/tree/main/week-1/Neural%20Network) | Neural networks, key concepts and optimization techniques |
+| 08 | Transfer Learning | Day 4 (03 Dec) | [Transfer-learning](https://github.com/Osama-Cloudjune/-Learning-Notes-Code-CloudJune-Learning-repo/tree/main/week-1/Transfer-learning) | Transfer learning with pretrained models |
+| 09 | PyTorch | Day 5 (04 Dec) | [pytorch](https://github.com/Osama-Cloudjune/-Learning-Notes-Code-CloudJune-Learning-repo/tree/main/week-1/pytorch) | PyTorch fundamentals, neural networks using core modules |
 
 ## 3. Completion Checklist
 
-- [x] 01. ML & DL Basics
-- [x] 02. Data Preprocessing & Feature Engineering
-- [x] 03. Model Selection & Hyperparameter Tuning
-- [x] 04. Ensemble Methods
-- [x] 05. Model Evaluation Metrics
-- [x] 06. Neural Network Training & Transfer Learning
-- [x] 07. PyTorch
+- [x] ML & DL Basics
+- [x] Data Preprocessing & Feature Engineering
+- [x] Model Selection
+- [x] Hyperparameter Tuning
+- [x] Ensemble Methods
+- [x] Model Evaluation Metrics
+- [x] Neural Networks
+- [x] Transfer Learning
+- [x] PyTorch
 
 ## 4. Next Week
 
