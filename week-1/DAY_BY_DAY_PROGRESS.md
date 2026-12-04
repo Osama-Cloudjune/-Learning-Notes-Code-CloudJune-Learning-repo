@@ -4,23 +4,23 @@
 **Back to:** [Week 1 README](README.md)
 
 ## Day 1 — 30 November 2026: ML Foundations & Data Preparation
-* Topics: [01. ML & DL Basics](01-ml-dl-basics) & [02. Data Preprocessing & Feature Engineering](02-data-preprocessing-feature-engineering)
+* Topics: ML & DL Basics & [Data Preprocessing & Feature Engineering](https://github.com/Osama-Cloudjune/-Learning-Notes-Code-CloudJune-Learning-repo/tree/main/week-1/feature-engineering)
 * Covered: ML/DL concepts, types and applications; preprocessing, feature engineering, transformation, scaling, encoding and Scikit-learn pipelines.
 
-## Day 2 — 01 December 2026: Model Selection & Ensembles
-* Topics: [03. Model Selection & Hyperparameter Tuning](03-model-selection-hyperparameter-tuning) & [04. Ensemble Methods](04-ensemble-methods)
+## Day 2 — 01 December 2026: Model Selection, Tuning & Ensembles
+* Topics: [Model Selection](https://github.com/Osama-Cloudjune/-Learning-Notes-Code-CloudJune-Learning-repo/tree/main/week-1/model%20selections), [Hyperparameter Tuning](https://github.com/Osama-Cloudjune/-Learning-Notes-Code-CloudJune-Learning-repo/tree/main/week-1/Hyperparameter-tunning) & [Ensemble Methods](https://github.com/Osama-Cloudjune/-Learning-Notes-Code-CloudJune-Learning-repo/tree/main/week-1/Ensemble%20methods)
 * Covered: model selection, hyperparameter tuning, performance evaluation; Random Forest, Boosting, Stacking and Blending.
 
 ## Day 3 — 02 December 2026: Model Evaluation
-* Topics: [05. Model Evaluation Metrics](05-model-evaluation-metrics)
+* Topics: [Model Evaluation Metrics](https://github.com/Osama-Cloudjune/-Learning-Notes-Code-CloudJune-Learning-repo/tree/main/week-1/Model-Evaluation%20metrics)
 * Covered: implementing key evaluation metrics for classification, regression and deep learning models.
 
-## Day 4 — 03 December 2026: Neural Networks
-* Topics: [06. Neural Network Training & Transfer Learning](06-neural-networks-transfer-learning)
-* Covered: implementing neural networks, key concepts and optimization techniques.
+## Day 4 — 03 December 2026: Neural Networks & Transfer Learning
+* Topics: [Neural Network](https://github.com/Osama-Cloudjune/-Learning-Notes-Code-CloudJune-Learning-repo/tree/main/week-1/Neural%20Network) & [Transfer Learning](https://github.com/Osama-Cloudjune/-Learning-Notes-Code-CloudJune-Learning-repo/tree/main/week-1/Transfer-learning)
+* Covered: implementing neural networks, key concepts, optimization techniques and transfer learning.
 
 ## Day 5 — 04 December 2026: PyTorch
-* Topics: [07. PyTorch](07-pytorch)
+* Topics: [PyTorch](https://github.com/Osama-Cloudjune/-Learning-Notes-Code-CloudJune-Learning-repo/tree/main/week-1/pytorch)
 * Covered: PyTorch fundamentals and implementing neural networks using core modules.
 
 ---
