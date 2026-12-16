@@ -305,6 +305,4 @@ Loader data **laata** hai, Splitter use **chhote chunks** mein todta hai.
 
 ---
 
-## References
-- Code: https://github.com/campusx-official/langchain-document-loaders
-- Docs: https://docs.langchain.com/oss/python/integrations/document_loaders
+ 
