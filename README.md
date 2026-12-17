@@ -1,6 +1,5 @@
 # CloudJune Learning: Notes & Code
-
-Teen hafton ka step-wise safar: **ML foundations → NLP & Computer Vision → RAG & LLM development**.
+**ML foundations → NLP & Computer Vision → RAG & LLM development**.
 
 ## Contents
 - [Setup](#setup)
