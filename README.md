@@ -29,8 +29,6 @@ pip install nltk spacy gensim transformers datasets diffusers tensorflow opencv-
 pip install sentence-transformers langchain-core langchain-community langchain-text-splitters langchain-huggingface langchain-chroma faiss-cpu pypdf librosa
 ```
 
-Kisi notebook mein `ModuleNotFoundError` aaye to wo package alag se install karo. Phir `jupyter notebook` chalao.
-
 ## Week 1: ML aur Deep Learning foundations
 
 | Step | Topic | Kya seekhna / karna hai | Open |
@@ -44,7 +42,6 @@ Kisi notebook mein `ModuleNotFoundError` aaye to wo package alag se install karo
 | 7 | Neural networks | Training aur optimization | [open](week-1/Neural%20Network) |
 | 8 | Transfer learning | Pretrained model reuse | [open](week-1/Transfer-learning) |
 
-**Checkpoint:** ek dataset par pipeline banao, do models compare karo, tune karo aur sahi metric se evaluate karo.
 
 ## Week 2: NLP aur Computer Vision
 
@@ -61,8 +58,6 @@ Kisi notebook mein `ModuleNotFoundError` aaye to wo package alag se install karo
 | 9 | CNN | CNN aur classic architectures | [open](week-2%20%28NLP%20%26%20computer%20Vision%20applications%29/CNN) |
 | 10 | YOLO | Object detection | [open](week-2%20%28NLP%20%26%20computer%20Vision%20applications%29/Object-detection%20using%20yolo) |
 
-**Checkpoint:** ek text classifier (TF-IDF vs BERT) aur ek image task (CNN ya YOLO) khud chalao.
-
 ## Week 3: RAG aur LLM development
 
 | Step | Topic | Kya seekhna / karna hai | Open |
@@ -74,11 +69,7 @@ Kisi notebook mein `ModuleNotFoundError` aaye to wo package alag se install karo
 | 5 | Vector stores | LangChain ke saath FAISS / Chroma | [open](week-3%20%28Intermediate%20RAG%20%26%20LLM%20Development%20%29/Component%20of%20Rag%20system/vector-stores) |
 | 6 | Retrievers | Similarity, MMR aur baaki types | [open](week-3%20%28Intermediate%20RAG%20%26%20LLM%20Development%20%29/Component%20of%20Rag%20system/Retrievers) |
 
-**Checkpoint:** apne PDF par retrieval pipeline banao: load → split → embed → store → retrieve.
-
 ## Architecture
-
-Teeno weeks ka poora flow ek diagram mein. Week 3 ka LLM answer wala hissa agla step hai, abhi repo ke topics mein nahi hai.
 
 ```mermaid
 flowchart TB
